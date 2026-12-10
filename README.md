@@ -6,6 +6,8 @@ Each thought becomes a small glowing pebble. When you're ready, shake your phone
 
 *Put it in the jar. Let it go.*
 
+**Live:** https://thecurioustab.github.io/overthinking-jar/
+
 ## Features
 - Type a thought and it morphs into a glowing pebble that drops into the jar
 - Tap a pebble to peek at its thought
